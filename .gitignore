@@ -1,0 +1,18 @@
+# Generated data and models: the scripts recreate these
+*.csv
+*.joblib
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Power BI cache and OS junk
+*.pbix.bak
+.DS_Store
+Thumbs.db
+
+# Secrets (never commit these)
+.env

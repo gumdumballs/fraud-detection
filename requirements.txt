@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn>=1.5
+xgboost>=2.0
+shap>=0.45
+joblib
+fastapi>=0.110
+uvicorn>=0.29
